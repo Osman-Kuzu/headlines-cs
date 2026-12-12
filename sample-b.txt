@@ -1,0 +1,3 @@
+delta line
+echo line
+foxtrot line
